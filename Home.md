@@ -1,0 +1,1 @@
+Setting up. The self-hosting guides from the docs/ folder are copied here automatically.
